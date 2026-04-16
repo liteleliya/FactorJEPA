@@ -1,0 +1,84 @@
+{
+  "current_total_events": 2844,
+  "baseline_total_events": 1709,
+  "overlap_events": 1208,
+  "new_only_events": 1636,
+  "baseline_only_events": 501,
+  "jaccard_overlap": 0.361136023916185,
+  "structural_issues": {},
+  "quality_proxy": {
+    "strong_near": 1808,
+    "strong_delta": 339,
+    "strong_depth": 2538,
+    "high_conf_proxy": 1614
+  },
+  "per_clip_delta_summary": {
+    "increased_clips": 357,
+    "decreased_clips": 5,
+    "unchanged_clips": 2027,
+    "mean_delta": 0.475094181665969,
+    "median_delta": 0.0
+  },
+  "top10_positive_delta": [
+    {
+      "clip_id": "000765",
+      "current_count": 47,
+      "baseline_count": 24,
+      "delta": 23
+    },
+    {
+      "clip_id": "000596",
+      "current_count": 34,
+      "baseline_count": 12,
+      "delta": 22
+    },
+    {
+      "clip_id": "000766",
+      "current_count": 36,
+      "baseline_count": 17,
+      "delta": 19
+    },
+    {
+      "clip_id": "002772",
+      "current_count": 32,
+      "baseline_count": 14,
+      "delta": 18
+    },
+    {
+      "clip_id": "002725",
+      "current_count": 30,
+      "baseline_count": 14,
+      "delta": 16
+    },
+    {
+      "clip_id": "000928",
+      "current_count": 19,
+      "baseline_count": 6,
+      "delta": 13
+    },
+    {
+      "clip_id": "000937",
+      "current_count": 24,
+      "baseline_count": 12,
+      "delta": 12
+    },
+    {
+      "clip_id": "000575",
+      "current_count": 24,
+      "baseline_count": 13,
+      "delta": 11
+    },
+    {
+      "clip_id": "000639",
+      "current_count": 30,
+      "baseline_count": 19,
+      "delta": 11
+    },
+    {
+      "clip_id": "000976",
+      "current_count": 19,
+      "baseline_count": 8,
+      "delta": 11
+    }
+  ]
+}
